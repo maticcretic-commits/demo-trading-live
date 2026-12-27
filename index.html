@@ -23,7 +23,7 @@ code{background:#0008;padding:2px 6px;border-radius:6px}footer{opacity:.78;text-
 @media(max-width:640px){th:nth-child(4),td:nth-child(4){display:none}.big{font-size:34px}}
 </style></head><body><div id="gate" style="position:fixed;inset:0;background:linear-gradient(120deg,#6c3df4,#00b4d8 55%,#06d6a0);display:flex;align-items:center;justify-content:center;z-index:99">
 <div style="background:#171b36;padding:28px;border-radius:18px;text-align:center;max-width:320px;width:90%">
-<h2>📈 Demo Trading</h2><p>Password daalo</p>
+<h2>📈 Demo Trading</h2><p>Enter password</p>
 <input id="pw" type="password" placeholder="Password" style="width:100%;padding:12px;border-radius:10px;border:0;font-size:16px">
 <button onclick="check()" style="width:100%;padding:12px;margin-top:12px;background:#ffd166">Open</button>
 <p id="err" style="color:#ff7b9c"></p></div></div>
@@ -32,12 +32,12 @@ async function check(){let v=document.getElementById('pw').value;
 let b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));
 let h=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
 if(h==='43c27b4e263fa191a6a7ec198cd4d5b47d17413c49d77dc533a01720707e3202'){sessionStorage.setItem('ok','1');document.getElementById('gate').remove()}
-else document.getElementById('err').textContent='Galat password'}
+else document.getElementById('err').textContent='Wrong password'}
 if(sessionStorage.getItem('ok'))document.getElementById('gate').remove();
 document.getElementById('pw').addEventListener('keydown',e=>{if(e.key==='Enter')check()});
 </script>
 <header><h1>📈 Demo Trading</h1><div class="sub">Simple English. Paper money only. No real buy. No real sell.</div>
-<span class="badge">DEMO / PAPER ONLY — NOT ADVICE</span></header><div id="stale" style="display:none;background:#d90429;padding:12px 18px;border-radius:12px;margin:14px 20px;font-weight:800">⚠️ Data purana hai — fresh update ka wait karo, is par trade mat karo.</div>
+<span class="badge">DEMO / PAPER ONLY — NOT ADVICE</span></header><div id="stale" style="display:none;background:#d90429;padding:12px 18px;border-radius:12px;margin:14px 20px;font-weight:800">⚠️ Data is old — wait for a fresh update, do not trade on this.</div>
 <script>let upd=new Date('2026-12-27T13:36:00+05:30');let now=new Date();let day=now.getDay();
 let mins=(now-upd)/60000; if(day>=1&&day<=5&&mins>180)document.getElementById('stale').style.display='block';</script><main>
 <section class="grid">
@@ -71,25 +71,25 @@ let mins=(now-upd)/60000; if(day>=1&&day<=5&&mins>180)document.getElementById('s
 
 <section><h2 class="sec">📊 Profit / Loss chart</h2>
 <canvas id="c" width="1000" height="220" style="width:100%;background:#171b36;border-radius:16px"></canvas>
-<p class="small">27 Dec 2026 · Sunday · Sab ₹0 · NO WINNER yet</p></section>
+<p class="small">27 Dec 2026 · Sunday · All ₹0 · NO WINNER yet</p></section>
 
-<section><h2 class="sec">🔴 Har trade — simple bhasha mein</h2>
-<div class="grid"><article class="card dark"><h2>Abhi koi trade nahi</h2>
-<p class="small">Har trade yahan aise dikhega: <b>kya kharida, kyun kharida, kyun becha, profit ya loss, kya seekha.</b> Loss bhi saaf dikhega. No fake profit.</p></article>
+<section><h2 class="sec">🔴 Every trade — in simple words</h2>
+<div class="grid"><article class="card dark"><h2>No trade yet</h2>
+<p class="small">Every trade will show here like this: <b>what was bought, why bought, why sold, profit or loss, what was learned.</b> Losses will show clearly too. No fake profit.</p></article>
 <article class="card orange"><h2>⚠️ Futures ≠ Options</h2>
-<p class="small">Sensibull tabs mein Jan futures hain, strategy options spread hai. Dono ka P&amp;L alag rank hoga. Sunday ka purana price signal nahi hai.</p></article></div></section>
+<p class="small">Sensibull tabs hold Jan futures, the strategy is an options spread. Both P&amp;L will rank separately. Sunday old price is not a signal.</p></article></div></section>
 
 <section><h2 class="sec">⏰ News timing</h2><div class="grid">
-<article class="card dark"><h2>Fresh news = trade</h2><p class="small">08:40 pre-market · 09:20 gap check · 11:30 midday · 14:45 pre-close · 16:30 ranking. News 30 minute se purani = STALE, no new trade.</p></article>
-<article class="card dark"><h2>🤝 Partners planning</h2><p class="small">ChatGPT, Perplexity, DeepSeek, Grok, Neon, Kaggle — sab private GitHub command center mein plan update karte hain. Har Muse apna folder, apna profile.</p></article>
+<article class="card dark"><h2>Fresh news = trade</h2><p class="small">08:40 pre-market · 09:20 gap check · 11:30 midday · 14:45 pre-close · 16:30 ranking. News older than 30 minutes = STALE, no new trade.</p></article>
+<article class="card dark"><h2>🤝 Partners planning</h2><p class="small">ChatGPT, Perplexity, DeepSeek, Grok, Neon, Kaggle — all plan and update in the private GitHub command center. Each Muse has its own folder and profile.</p></article>
 </div></section>
 <section><h2 class="sec">🗓️ Monday timeline</h2><div class="grid">
-<article class="card orange"><h2>08:40</h2><p class="small">Fresh news check. Purani news = no trade.</p></article>
-<article class="card blue"><h2>09:20</h2><p class="small">Gap + trigger check. Signal hai to paper entry, nahi to NO-TRADE.</p></article>
-<article class="card purple"><h2>11:30 · 14:45</h2><p class="small">Breaking news dobara check. Galat hua to exit rule se.</p></article>
-<article class="card green"><h2>16:30</h2><p class="small">Ranking + din ka result simple bhasha mein.</p></article>
+<article class="card orange"><h2>08:40</h2><p class="small">Fresh news check. Old news = no trade.</p></article>
+<article class="card blue"><h2>09:20</h2><p class="small">Gap + trigger check. Signal means paper entry, no signal means NO-TRADE.</p></article>
+<article class="card purple"><h2>11:30 · 14:45</h2><p class="small">Breaking news check again. If wrong, exit by rule.</p></article>
+<article class="card green"><h2>16:30</h2><p class="small">Ranking + day result in simple words.</p></article>
 </div>
-<div class="card red" style="margin-top:16px"><h2>🛑 Aaj NO-TRADE kyun?</h2><p class="small">Sunday market band hai. Price purana hai, signal nahi hai. Isliye no trade = sahi decision. Ranking net hai — costs kaat ke, receipt ke bina score nahi.</p></div>
+<div class="card red" style="margin-top:16px"><h2>🛑 Why NO-TRADE today?</h2><p class="small">Sunday market is closed. Price is old, there is no signal. So no trade is the right decision. Ranking is net — after costs, no receipt means no score.</p></div>
 </section>
 <section><details><summary>🔧 Background — technical section (tap to open)</summary>
 <p class="small">Pre-register entry/target/stop before trade. Hash-lock nightly plan (input + config + sheet + manifest SHA-256). Morning may cancel, never add/change strategy. Hash-chained ledger; duplicate + tamper detection.</p>
