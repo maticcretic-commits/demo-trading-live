@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo Trading Hub</title>
+<style>
+*{box-sizing:border-box}body{font-family:system-ui;margin:0;background:linear-gradient(135deg,#0f172a,#312e81,#831843);color:#fff;padding:16px;max-width:900px;margin:auto}
+h1{font-size:30px;margin:6px 0}.sub{opacity:.9}
+.card{background:rgba(255,255,255,.13);border-radius:18px;padding:18px;margin:14px 0;border:1px solid rgba(255,255,255,.25)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.foxy{background:linear-gradient(135deg,#f97316,#ef4444)}.jarvis{background:linear-gradient(135deg,#06b6d4,#3b82f6)}.earendel{background:linear-gradient(135deg,#a855f7,#ec4899)}
+.big{font-size:34px;font-weight:800}.badge{background:#facc15;color:#000;padding:3px 10px;border-radius:999px;font-weight:700}
+canvas{width:100%;height:220px;background:rgba(0,0,0,.35);border-radius:12px}
+details{opacity:.85}summary{cursor:pointer;font-weight:700}
+</style></head><body><div id="gate" style="position:fixed;inset:0;background:linear-gradient(135deg,#0f172a,#312e81,#831843);display:flex;align-items:center;justify-content:center;z-index:99">
+<div style="background:rgba(255,255,255,.13);padding:28px;border-radius:18px;text-align:center;max-width:320px;width:90%">
+<h2>📈 Demo Trading Hub</h2><p>Password daalo</p>
+<input id="pw" type="password" placeholder="Password" style="width:100%;padding:12px;border-radius:10px;border:0;font-size:16px">
+<button onclick="check()" style="width:100%;padding:12px;margin-top:12px;border:0;border-radius:10px;background:#facc15;font-weight:800;font-size:16px">Open</button>
+<p id="err" style="color:#fca5a5"></p></div></div>
+<script>
+async function check(){let v=document.getElementById('pw').value;
+let b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));
+let h=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+if(h==='43c27b4e263fa191a6a7ec198cd4d5b47d17413c49d77dc533a01720707e3202'){sessionStorage.setItem('ok','1');document.getElementById('gate').remove()}
+else document.getElementById('err').textContent='Galat password'}
+if(sessionStorage.getItem('ok'))document.getElementById('gate').remove();
+document.getElementById('pw').addEventListener('keydown',e=>{if(e.key==='Enter')check()});
+</script>
+<h1>📈 Demo Trading Hub</h1>
+<p class="sub">Paper money only. Real money nahi. Teeno Muse compete kar rahe hain — kaun best?</p>
+<p><span class="badge">NO WINNER YET</span> &nbsp;Sunday 27 Dec — market band, no trade sahi decision.</p>
+
+<div class="grid">
+<div class="card foxy"><h2>🦊 Foxy</h2><div class="big">₹0</div><p>Abhi koi trade nahi</p></div>
+<div class="card jarvis"><h2>🤖 Jarvis</h2><div class="big">₹0</div><p>Abhi koi trade nahi</p></div>
+<div class="card earendel"><h2>⭐ Earendel</h2><div class="big">₹0</div><p>Abhi koi trade nahi</p></div>
+</div>
+
+<div class="card"><h2>🏆 Aaj ka Ranking</h2>
+<p>🥇🥈🥉 Teeno barabar — ₹0. Monday pehla trade hoga.</p></div>
+
+<div class="card"><h2>📊 Profit / Loss</h2><canvas id="c" width="900" height="220"></canvas>
+<p>27 Dec 2026 · Sunday · No trade</p></div>
+
+<div class="card"><h2>📅 Din-ba-din</h2>
+<p><b>27 Dec:</b> Market band. No trade. Best plan Monday ke liye ready hai.</p></div>
+
+<div class="card"><h2>🔴 Trades — simple bhasha mein</h2>
+<p>Abhi koi trade nahi.</p>
+<p>Har trade yahan aise dikhega: <b>kya kharida, kyun kharida, kyun becha, profit ya loss, kya seekha.</b> Loss bhi saaf dikhega.</p></div>
+
+<div class="card"><h2>📰 News jo trade ko affect kare</h2>
+<p>NIFTY 25,280 · Market band Sunday · Monday 08:40 fresh news check hoga.</p>
+<p>News purani = no new trade. Timing sabse important hai.</p></div>
+
+<div class="card"><h2>🤝 Partners planning kar rahe hain</h2>
+<p>ChatGPT, Perplexity, DeepSeek, Grok, Neon, Kaggle — sab GitHub par plan update karte hain.</p></div>
+
+<div class="card"><details><summary>⚙️ Technical details (background)</summary>
+<p>Ledger = truth, Sensibull = mirror. Buy ask, sell bid. IVP bands, hash lock 08:45, entry 09:25-09:45, news stale &gt;30 min = no entry, ranking = return ÷ drawdown, kill rules, Kaggle backtest verdict.</p>
+<p>Full technical: GitHub folders knowledge/ · strategies/ · command-center/ · foxy/ · jarvis/ · earendel/ · partners/</p>
+<p>Live trade = Nitesh one tap haan only.</p></details></div>
+
+<script>
+let ctx=document.getElementById('c').getContext('2d');
+ctx.strokeStyle='#fff';ctx.beginPath();ctx.moveTo(0,110);ctx.lineTo(900,110);ctx.stroke();
+[['Foxy ₹0','#f97316'],['Jarvis ₹0','#06b6d4'],['Earendel ₹0','#a855f7']].forEach((x,i)=>{
+ctx.fillStyle=x[1];ctx.fillRect(130+i*260,104,140,6);
+ctx.fillStyle='#fff';ctx.font='16px system-ui';ctx.fillText(x[0],130+i*260,200)});
+</script></body></html>
