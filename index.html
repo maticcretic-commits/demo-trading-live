@@ -38,7 +38,7 @@ document.getElementById('pw').addEventListener('keydown',e=>{if(e.key==='Enter')
 </script>
 <header><h1>📈 Demo Trading</h1><div class="sub">Simple English. Paper money only. No real buy. No real sell.</div>
 <span class="badge">DEMO / PAPER ONLY — NOT ADVICE</span></header><div id="stale" style="display:none;background:#d90429;padding:12px 18px;border-radius:12px;margin:14px 20px;font-weight:800">⚠️ Data is old — wait for a fresh update, do not trade on this.</div>
-<script>let upd=new Date('2026-12-27T13:36:00+05:30');let now=new Date();let day=now.getDay();
+<script>let upd=new Date('2026-12-28T15:55:00+05:30');let now=new Date();let day=now.getDay();
 let mins=(now-upd)/60000; if(day>=1&&day<=5&&mins>180)document.getElementById('stale').style.display='block';</script><main>
 <section class="grid">
 <article class="card purple"><h2>👤 Earendel</h2><div class="big">0 trades</div><p class="small">Waiting for first real paper signal.<br>Today: <b>NO-TRADE</b> is a good decision.</p></article>
@@ -71,13 +71,13 @@ let mins=(now-upd)/60000; if(day>=1&&day<=5&&mins>180)document.getElementById('s
 
 <section><h2 class="sec">📊 Profit / Loss chart</h2>
 <canvas id="c" width="1000" height="220" style="width:100%;background:#171b36;border-radius:16px"></canvas>
-<p class="small">27 Dec 2026 · Sunday · All ₹0 · NO WINNER yet</p></section>
+<p class="small">28 Dec 2026 · Paper ledger All ₹0 · NO WINNER · old futures P&amp;L invalid</p></section>
 
 <section><h2 class="sec">🔴 Every trade — in simple words</h2>
 <div class="grid"><article class="card dark"><h2>No trade yet</h2>
 <p class="small">Every trade will show here like this: <b>what was bought, why bought, why sold, profit or loss, what was learned.</b> Losses will show clearly too. No fake profit.</p></article>
 <article class="card orange"><h2>⚠️ Futures ≠ Options</h2>
-<p class="small">Sensibull tabs hold Jan futures, the strategy is an options spread. Both P&amp;L will rank separately. Sunday old price is not a signal.</p></article></div></section>
+<p class="small">28 Dec fix: old Sensibull drafts were duplicate Jan futures baskets (shown about -₹1.79 lakh) — INVALID for ranking, not booked. Correct 9 distinct defined-risk spreads, 5 Jan expiry, 1 lot, capped loss. Ranking tied ₹0, no winner.</p></article></div></section>
 
 <section><h2 class="sec">⏰ News timing</h2><div class="grid">
 <article class="card dark"><h2>Fresh news = trade</h2><p class="small">08:40 pre-market · 09:20 gap check · 11:30 midday · 14:45 pre-close · 16:30 ranking. News older than 30 minutes = STALE, no new trade.</p></article>
@@ -107,8 +107,17 @@ let mins=(now-upd)/60000; if(day>=1&&day<=5&&mins>180)document.getElementById('s
 <p class="small">Automation Mon–Fri 20:30 + 08:45 IST. No receipt by 09:00 = NO-TRADE. STOP kill-switch. Fail-closed on stale/corrupt data.</p>
 <p class="small">20 stocks: RELIANCE, TCS, HDFCBANK, ICICIBANK, INFY, HINDUNILVR, ITC, SBIN, BHARTIARTL, LT, KOTAKBANK, AXISBANK, BAJFINANCE, ASIANPAINT, MARUTI, TITAN, SUNPHARMA, ULTRACEMCO, NESTLEIND, POWERGRID.</p>
 <p class="small">Local: <code>~/workspace/paper-trading/</code> tests 33/33, <code>request_live()</code> refused. No login/password/OTP/live order here.</p>
-</details></section></main>
-<footer>Demo/paper only. Not financial advice. Login + live tap = nitesh only.<br>Earendel strategy · Jarvis own · Foxy own · Verifier signs daily.<br>Last updated: 27 Dec 2026, 13:39 IST · English version</footer>
+</details></section><section><h2 class="sec">📋 Today Portfolio — 28 Dec 2026 (all 41 demo)</h2>
+<div class="grid">
+<article class="card green"><h2>Real money</h2><div class="big">₹50,000 safe</div><p class="small">0 real positions · ₹0 real loss<br>Zerodha approved, orders after 24 working hours. Real tomorrow only gates + tap.</p></article>
+<article class="card purple"><h2>41 demo portfolios</h2><div class="big">₹3,99,738 gross</div><p class="small">Booked ₹3,98,879 + unbooked ₹859 at 14:35–14:38 signed-in check.<br>⚠️ Includes v1 duplicate futures ₹3,91,708 — invalid ranking, not clean profit.</p></article>
+<article class="card blue"><h2>v2/v3 booked</h2><div class="big">+₹8,837 gross</div><p class="small">~+₹7,641 net after est. charges.<br>Foxy net-known ₹4,920 · Earendel ₹2,167 · Jarvis ₹516</p></article>
+<article class="card orange"><h2>Tomorrow</h2><div class="big">YESBANK demo</div><p class="small">₹2,000 risk · pullback ₹20.20–20.60 · stop ₹19.90 · target ₹21.20<br>Expiry day, no forced entry.</p></article>
+</div>
+<p class="small">Full 41-portfolio table: TODAY-PORTFOLIO-2026-12-28.md in repo. Closing draft P&amp;L unverified (scheduled browser signed out) — not ₹0. NIFTY pinned 25,350 max pain, expiry 29 Dec, VIX ~12.9. Updated 28 Dec 2026 ~15:55 IST.</p>
+</section>
+</main>
+<footer>Demo/paper only. Not financial advice. Login + live tap = nitesh only.<br>Earendel strategy · Jarvis own · Foxy own · Verifier signs daily.<br>Last updated: 28 Dec 2026, 09:27 IST · English version</footer>
 <script>
 const people=[{name:"Earendel",emoji:"👤",score:0,trades:0,notrade:1,costs:"₹0",status:"NO-TRADE"},
 {name:"Jarvis",emoji:"🤖",score:0,trades:0,notrade:0,costs:"—",status:"Receipt pending"},
