@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-28",
+  "generated_ist": "2026-12-28 15:55",
+  "source": "Sensibull signed-in tab 14:35-14:38 IST (41 drafts) + export 11:13 audit + public chain close; scheduled browser signed out after, closing P&L unverified - not zero",
+  "real_money": {
+    "balance_inr": 50000,
+    "positions": 0,
+    "loss_inr": 0,
+    "note": "NFO disabled attempts rejected; Zerodha approved 12:42, orders after 24 working hours; real only gates+tap"
+  },
+  "market_close": {
+    "nifty_signedout_print": 25390.65,
+    "nifty_chg_pct": 0.44,
+    "open": 25280.8,
+    "low": 25163.55,
+    "high": 25390.65,
+    "vix": 12.9,
+    "pcr": 0.93,
+    "max_pain": 25350,
+    "expiry": "2026-12-29",
+    "caveat": "post-close signed-out print jumped from 25352 at 15:38; treat closing/delayed, not trigger"
+  },
+  "portfolios_41": [
+    {
+      "name": "V4-BullPut-5000",
+      "total_gross_inr": 195,
+      "unbooked_inr": 195,
+      "booked_inr": 0,
+      "note": "live unbooked ~+124 later 14:35-38"
+    },
+    {
+      "name": "V4-BullCall-5000",
+      "total_gross_inr": -367,
+      "unbooked_inr": -367,
+      "booked_inr": 0,
+      "note": "live unbooked ~-374 later"
+    },
+    {
+      "name": "Foxy-BankNifty Range v3",
+      "total_gross_inr": 331,
+      "unbooked_inr": 0,
+      "booked_inr": 331,
+      "note": ""
+    },
+    {
+      "name": "Jarvis-3 Bear Call Spread v3",
+      "total_gross_inr": -536,
+      "unbooked_inr": 0,
+      "booked_inr": -536,
+      "note": ""
+    },
+    {
+      "name": "Earendel-EventGuard v2",
+      "total_gross_inr": 608,
+      "unbooked_inr": 0,
+      "booked_inr": 608,
+      "note": ""
+    },
+    {
+      "name": "Foxy-Quality Momentum v2",
+      "total_gross_inr": 1167,
+      "unbooked_inr": 0,
+      "booked_inr": 1167,
+      "note": ""
+    },
+    {
+      "name": "Jarvis-2 Bull Put Spread v2",
+      "total_gross_inr": 1277,
+      "unbooked_inr": 0,
+      "booked_inr": 1277,
+      "note": ""
+    },
+    {
+      "name": "Foxy-Quality Momentum v3",
+      "total_gross_inr": 1326,
+      "unbooked_inr": 0,
+      "booked_inr": 1326,
+      "note": ""
+    },
+    {
+      "name": "Earendel-Trend v2",
+      "total_gross_inr": 1849,
+      "unbooked_inr": 0,
+      "booked_inr": 1849,
+      "note": ""
+    },
+    {
+      "name": "Foxy-Nifty Swing v2",
+      "total_gross_inr": 2815,
+      "unbooked_inr": 0,
+      "booked_inr": 2815,
+      "note": ""
+    },
+    {
+      "name": "Foxy-BankNifty Range",
+      "total_gross_inr": 9619,
+      "unbooked_inr": 0,
+      "booked_inr": 9619,
+      "note": "selected v1"
+    },
+    {
+      "name": "Earendel-EventGuard",
+      "total_gross_inr": 60431,
+      "unbooked_inr": 0,
+      "booked_inr": 60431,
+      "note": "v1"
+    },
+    {
+      "name": "Earendel-MeanRevert",
+      "total_gross_inr": 63045,
+      "unbooked_inr": 0,
+      "booked_inr": 63045,
+      "note": "v1"
+    },
+    {
+      "name": "Jarvis-3 Bear Call Spread",
+      "total_gross_inr": 48024,
+      "unbooked_inr": 0,
+      "booked_inr": 48024,
+      "note": "v1"
+    },
+    {
+      "name": "Earendel-Trend",
+      "total_gross_inr": 50123,
+      "unbooked_inr": 0,
+      "booked_inr": 50123,
+      "note": "selected v1"
+    },
+    {
+      "name": "Foxy-Nifty Swing",
+      "total_gross_inr": 43959,
+      "unbooked_inr": 0,
+      "booked_inr": 43959,
+      "note": "selected v1"
+    },
+    {
+      "name": "Jarvis-2 Bull Put Spread",
+      "total_gross_inr": 43786,
+      "unbooked_inr": 0,
+      "booked_inr": 43786,
+      "note": "v1"
+    },
+    {
+      "name": "Jarvis-1 Iron Condor",
+      "total_gross_inr": 35028,
+      "unbooked_inr": 0,
+      "booked_inr": 35028,
+      "note": "selected v1"
+    },
+    {
+      "name": "Foxy-Quality Momentum",
+      "total_gross_inr": 37693,
+      "unbooked_inr": 0,
+      "booked_inr": 37693,
+      "note": "selected v1"
+    },
+    {
+      "name": "V3-A-TrendSpread",
+      "total_gross_inr": -65,
+      "unbooked_inr": -65,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "V2-Jarvis-BearHedge",
+      "total_gross_inr": -1238,
+      "unbooked_inr": 0,
+      "booked_inr": -1238,
+      "note": ""
+    },
+    {
+      "name": "Earendel-EventGuard v3",
+      "total_gross_inr": -26,
+      "unbooked_inr": -26,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "Earendel-MeanRevert v3",
+      "total_gross_inr": 68,
+      "unbooked_inr": 68,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "Foxy-Nifty Swing v3",
+      "total_gross_inr": 335,
+      "unbooked_inr": 335,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "Earendel-Trend v3",
+      "total_gross_inr": 380,
+      "unbooked_inr": 380,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "Jarvis-2 Bull Put Spread v3",
+      "total_gross_inr": 397,
+      "unbooked_inr": 397,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "V3-C-HedgeEvent",
+      "total_gross_inr": 0,
+      "unbooked_inr": 0,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "V3-B-RangeCondor",
+      "total_gross_inr": 0,
+      "unbooked_inr": 0,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "Jarvis-1 Iron Condor v3",
+      "total_gross_inr": -26,
+      "unbooked_inr": -26,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "Foxy-BankNifty Range v2",
+      "total_gross_inr": 713,
+      "unbooked_inr": 0,
+      "booked_inr": 713,
+      "note": ""
+    },
+    {
+      "name": "V2-Foxy-Quality",
+      "total_gross_inr": 0,
+      "unbooked_inr": 0,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "V2-Foxy-BankCondor",
+      "total_gross_inr": 0,
+      "unbooked_inr": 0,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "V2-Foxy-Nifty",
+      "total_gross_inr": 0,
+      "unbooked_inr": 0,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "V2-Earendel-EventGuard",
+      "total_gross_inr": 0,
+      "unbooked_inr": 0,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "V2-Earendel-MeanRevert",
+      "total_gross_inr": 0,
+      "unbooked_inr": 0,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "V2-Earendel-Trend",
+      "total_gross_inr": 0,
+      "unbooked_inr": 0,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "Jarvis-3 Bear Call Spread v2",
+      "total_gross_inr": -1141,
+      "unbooked_inr": 0,
+      "booked_inr": -1141,
+      "note": ""
+    },
+    {
+      "name": "V2-Jarvis-Bullish",
+      "total_gross_inr": 0,
+      "unbooked_inr": 0,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "V2-Jarvis-Condor",
+      "total_gross_inr": 0,
+      "unbooked_inr": 0,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "Earendel-MeanRevert v2",
+      "total_gross_inr": 36,
+      "unbooked_inr": 36,
+      "booked_inr": 0,
+      "note": ""
+    },
+    {
+      "name": "Jarvis-1 Iron Condor v2",
+      "total_gross_inr": -68,
+      "unbooked_inr": -68,
+      "booked_inr": 0,
+      "note": ""
+    }
+  ],
+  "totals_41_gross": {
+    "total": 399738,
+    "unbooked": 859,
+    "booked": 398879,
+    "warning": "includes v1 duplicate futures invalid ranking; Sensibull gross, charges not deducted"
+  },
+  "scoreboard_export": {
+    "Foxy": [
+      7,
+      96910,
+      4920
+    ],
+    "Jarvis": [
+      5,
+      127852,
+      516
+    ],
+    "Earendel": [
+      5,
+      176056,
+      2167
+    ]
+  },
+  "tomorrow": "YESBANK Rs2000-risk demo pullback 20.20-20.60 stop 19.90 target 21.20; real only Zerodha allowed+gates+tap"
+}
