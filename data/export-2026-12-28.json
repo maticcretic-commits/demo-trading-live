@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-28",
+  "rows": [
+    [
+      "2026-12-27/28",
+      "v1",
+      "Foxy",
+      "Quality Momentum",
+      20,
+      "20 long Jan stock futures",
+      "27 Dec stale",
+      "28 Dec 10:36",
+      37693,
+      null,
+      null,
+      "booked",
+      "duplicate basket, beta windfall"
+    ],
+    [
+      "2026-12-27/28",
+      "v1",
+      "Jarvis",
+      "Iron Condor (name only)",
+      20,
+      "20 long futures",
+      "27 Dec",
+      "10:38",
+      35028,
+      null,
+      null,
+      "booked",
+      "name!=legs"
+    ],
+    [
+      "2026-12-27/28",
+      "v1",
+      "Foxy",
+      "Nifty Swing",
+      20,
+      "20 long futures",
+      "27 Dec",
+      "10:44",
+      43959,
+      null,
+      null,
+      "booked",
+      "later exit higher"
+    ],
+    [
+      "2026-12-27/28",
+      "v1",
+      "Jarvis",
+      "Bull Put (name only)",
+      20,
+      "20 long futures",
+      "27 Dec",
+      "concurrent",
+      44059,
+      null,
+      null,
+      "booked",
+      "duplicate"
+    ],
+    [
+      "2026-12-27/28",
+      "v1",
+      "Jarvis",
+      "Bear Call (name only)",
+      20,
+      "20 long futures",
+      "27 Dec",
+      "10:52",
+      48024,
+      null,
+      null,
+      "booked",
+      "duplicate"
+    ],
+    [
+      "2026-12-27/28",
+      "v1",
+      "Earendel",
+      "Trend",
+      20,
+      "20 long futures",
+      "27 Dec",
+      "10:52",
+      50123,
+      null,
+      null,
+      "booked",
+      "duplicate"
+    ],
+    [
+      "2026-12-27/28",
+      "v1",
+      "Earendel",
+      "MeanRevert",
+      20,
+      "20 long futures",
+      "27 Dec",
+      "10:56",
+      63045,
+      null,
+      null,
+      "booked",
+      "duplicate"
+    ],
+    [
+      "2026-12-27/28",
+      "v1",
+      "Earendel",
+      "EventGuard",
+      20,
+      "20 long futures",
+      "27 Dec",
+      "11:00",
+      60431,
+      null,
+      null,
+      "booked",
+      "duplicate"
+    ],
+    [
+      "2026-12-27/28",
+      "v1",
+      "Foxy",
+      "BankNifty Range",
+      20,
+      "bank futures",
+      "27 Dec",
+      "11:05",
+      9619,
+      null,
+      null,
+      "booked",
+      "weak banks"
+    ],
+    [
+      "2026-12-28",
+      "v2",
+      "Foxy",
+      "Nifty Swing v2",
+      65,
+      "debit spread 5Jan",
+      "09:29-38",
+      "11:06",
+      2815,
+      124,
+      2691,
+      "booked",
+      "giveback earlier"
+    ],
+    [
+      "2026-12-28",
+      "v2",
+      "Earendel",
+      "Trend v2",
+      65,
+      "debit spread",
+      "09:29-38",
+      "11:06",
+      1849,
+      110,
+      1739,
+      "booked",
+      "recovery delta"
+    ],
+    [
+      "2026-12-28",
+      "v2",
+      "Jarvis",
+      "Bull Put v2",
+      65,
+      "credit spread",
+      "09:29-38",
+      "11:08",
+      1277,
+      100,
+      1177,
+      "booked",
+      "IV easing"
+    ],
+    [
+      "2026-12-28",
+      "v2",
+      "Foxy",
+      "Quality v2",
+      65,
+      "calendar call",
+      "09:29-38",
+      "11:08",
+      1167,
+      130,
+      1037,
+      "booked",
+      ""
+    ],
+    [
+      "2026-12-28",
+      "v2",
+      "Earendel",
+      "EventGuard v2",
+      65,
+      "long straddle",
+      "09:29-38",
+      "11:09 giveback",
+      608,
+      180,
+      428,
+      "booked",
+      "theta -1462/day"
+    ],
+    [
+      "2026-12-28",
+      "v3",
+      "Foxy",
+      "Quality v3",
+      65,
+      "bull condor 25500-26250",
+      "10:03",
+      "11:07",
+      1326,
+      222,
+      1104,
+      "booked",
+      "only v3 mover"
+    ],
+    [
+      "2026-12-28",
+      "v3",
+      "Foxy",
+      "BankRange v3",
+      30,
+      "condor 62000-63200 25Jan",
+      "10:04",
+      "11:13 giveback",
+      331,
+      243,
+      88,
+      "booked",
+      "peak1087 strike crossed"
+    ],
+    [
+      "2026-12-28",
+      "v3",
+      "Jarvis",
+      "Bear Call v3",
+      65,
+      "S25200CE B25250CE",
+      "09:59",
+      "11:12 stop",
+      -536,
+      125,
+      -661,
+      "booked",
+      "short ITM uptrend"
+    ]
+  ],
+  "open": [
+    [
+      "v2",
+      "Foxy BankRange",
+      518
+    ],
+    [
+      "v2",
+      "Jarvis BearCall",
+      -1651
+    ],
+    [
+      "v2",
+      "Jarvis Condor",
+      -520
+    ],
+    [
+      "v2",
+      "Earendel MeanRevert",
+      -29
+    ],
+    [
+      "v3",
+      "Foxy Swing",
+      478
+    ],
+    [
+      "v3",
+      "Earendel Trend",
+      455
+    ],
+    [
+      "v3",
+      "Jarvis BullPut",
+      390
+    ],
+    [
+      "v3",
+      "Earendel EventGuard",
+      -49
+    ],
+    [
+      "v3",
+      "Earendel MeanRevert",
+      -146
+    ],
+    [
+      "v3",
+      "Jarvis Condor",
+      -202
+    ]
+  ],
+  "scoreboard": {
+    "Foxy": [
+      7,
+      96910,
+      4920
+    ],
+    "Jarvis": [
+      5,
+      127852,
+      516
+    ],
+    "Earendel": [
+      5,
+      176056,
+      2167
+    ]
+  }
+}
