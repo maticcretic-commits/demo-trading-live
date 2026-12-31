@@ -38,16 +38,16 @@ document.getElementById('pw').addEventListener('keydown',e=>{if(e.key==='Enter')
 </script>
 <header><h1>📈 Demo Trading</h1><div class="sub">Simple English. Paper money only. No real buy. No real sell.</div>
 <span class="badge">DEMO / PAPER ONLY — NOT ADVICE</span></header><div id="stale" style="display:none;background:#d90429;padding:12px 18px;border-radius:12px;margin:14px 20px;font-weight:800">⚠️ Data is old — wait for a fresh update, do not trade on this.</div>
-<script>let upd=new Date('2026-12-29T16:31:00+05:30');let now=new Date();let day=now.getDay();
+<script>let upd=new Date('2026-12-31T16:30:00+05:30');let now=new Date();let day=now.getDay();
 let mins=(now-upd)/60000; if(day>=1&&day<=5&&mins>180)document.getElementById('stale').style.display='block';</script><main>
-<section><h2 class="sec">📅 Evening update — Tue 29 Dec 2026</h2>
+<section><h2 class="sec">📅 Evening update — Thu 31 Dec 2026</h2>
 <div class="grid">
-<article class="card green"><h2>No new paper trade today</h2><p class="small">Nobody made a new profit or loss today. Waiting was the best choice on a falling market day.</p></article>
+<article class="card green"><h2>No new paper trade today</h2><p class="small">Nobody made a new profit or loss today. The market rose strongly on the last day of the year, but we could not check the old open paper lists because the account stayed signed out.</p></article>
 <article class="card blue"><h2>Clean ranking (after charges)</h2><p class="small">Foxy ₹4,920 first · Earendel ₹2,167 second · Jarvis ₹516 third. Same as yesterday.</p></article>
-<article class="card orange"><h2>Market today</h2><p class="small">Main market closed at 25,275, down 0.46%. Sensex 82,182, down 0.41%. Bank shares fell more, down 0.86%.</p></article>
-<article class="card red"><h2>Closing profit unknown</h2><p class="small">Old open paper lists could not be checked because the account was signed out. It is unknown, not zero. Paper only, no real money trade.</p></article>
+<article class="card orange"><h2>Market today</h2><p class="small">Main market closed at 25,310, up 0.92%. Sensex 82,249, up 0.86%. Bank shares rose less, up 0.49%. Rupee 93.46 for one US dollar.</p></article>
+<article class="card red"><h2>Closing profit unknown</h2><p class="small">Final closing profit of old open paper lists could not be checked because the account stayed signed out — unknown, not zero. Paper only.</p></article>
 </div>
-<p class="small" style="margin-top:14px">Yes Bank stayed near ₹21 with no clear stake news, so we skipped it. Lesson: waiting protects money. Last synced: 2026-12-29 16:31 IST.</p></section>
+<p class="small" style="margin-top:14px">Lesson: do not start a trade when you cannot check it or close it on time, even on a rising day. Last synced: 2026-12-31 16:30 IST.</p></section>
 <section><h2 class="sec">🧾 Today's portfolio report — Mon 28 Dec 2026 (all 41 demo portfolios)</h2>
 <div class="grid">
 <article class="card orange"><h2>All 41 portfolios (gross)</h2><div class="big">₹3,99,738</div><p class="small">Booked ₹3,98,879 + unbooked ₹859<br>Signed-in Sensibull check 14:35–14:38 IST. Gross — charges not deducted.</p></article>
@@ -130,7 +130,7 @@ let mins=(now-upd)/60000; if(day>=1&&day<=5&&mins>180)document.getElementById('s
 <p class="small">20 stocks: RELIANCE, TCS, HDFCBANK, ICICIBANK, INFY, HINDUNILVR, ITC, SBIN, BHARTIARTL, LT, KOTAKBANK, AXISBANK, BAJFINANCE, ASIANPAINT, MARUTI, TITAN, SUNPHARMA, ULTRACEMCO, NESTLEIND, POWERGRID.</p>
 <p class="small">Local: <code>~/workspace/paper-trading/</code> tests 33/33, <code>request_live()</code> refused. No login/password/OTP/live order here.</p>
 </details></section></main>
-<footer>Demo/paper only. Not financial advice. Login + live tap = nitesh only.<br>Earendel strategy · Jarvis own · Foxy own · Verifier signs daily.<br>Last updated: 29 Dec 2026, 16:31 IST — evening refresh, no new paper trade today, clean ranking Foxy ₹4,920 / Earendel ₹2,167 / Jarvis ₹516, closing profit unknown (signed out, not zero) · English version</footer>
+<footer>Demo/paper only. Not financial advice. Login + live tap = nitesh only.<br>Earendel strategy · Jarvis own · Foxy own · Verifier signs daily.<br>Last updated: 31 Dec 2026, 16:30 IST — evening refresh, no new paper trade today, clean ranking Foxy ₹4,920 / Earendel ₹2,167 / Jarvis ₹516, closing profit unknown (signed out, not zero) · English version</footer>
 <script>
 const people=[{name:"Earendel",emoji:"👤",score:0,trades:0,notrade:1,costs:"₹0",status:"NO-TRADE"},
 {name:"Jarvis",emoji:"🤖",score:0,trades:0,notrade:0,costs:"—",status:"Receipt pending"},
